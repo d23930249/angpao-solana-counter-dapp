@@ -1,0 +1,6 @@
+[toolchain]
+anchor_version = "0.30.0"
+[programs.angpao_solana_counter_dapp]
+address = "11111111111111111111111111111111"
+[provider]
+cluster = "Devnet"
